@@ -20,7 +20,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://taanviir.itch.io/the-intergalactic-festival"><img src="https://img.itch.zone/aW1nLzMxMDI3MjU1LmpwZw==/original/gdpxuc.jpg" alt="The Intergalactic Festival" width="100%"></a>
-<h3>The Intergalactic Festival</h3>
+<h3>The Intergalactic Festival · 3rd place</h3>
 <p>Win a pavilion for Earth. Each alien host changes the rules of your card battle, and each passport stamp gives your deck a permanent power.</p>
 <p>Built with Tanvir Ahmed Anas and Mahad Abdullah in one weekend for <a href="https://itch.io/jam/shift-game-jam/rate/5180443">SHIFT Game Jam · Oct 2026</a>.</p>
 <p><a href="https://taanviir.itch.io/the-intergalactic-festival"><strong>Play in browser ↗</strong></a> &nbsp; <code>Unity 6</code></p>
