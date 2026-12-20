@@ -1,6 +1,6 @@
 <img src="banner.png" width="100%" alt="Abdul Aziz (@ax7k) · Local AI and bilingual apps">
 
-<p>I build AI tools that let you check the model’s work yourself. Try these two in your browser.</p>
+<p>I build AI tools that let you check the model’s work yourself.</p>
 
 <h3><img src="https://raw.githubusercontent.com/ax7k/hushcut/main/docs/mark.svg" alt="" width="28" align="absmiddle"> &nbsp;hushere.</h3>
 
@@ -9,12 +9,6 @@
 <p>Turn a support call into a training clip. Remove the caller’s name and phone number, then listen to the refund conversation. Record your own voice for live transcription, restore individual details, and export a WAV or copy the redacted text. Audio stays in your browser.</p>
 
 <p><a href="https://ax7k.github.io/hushcut/"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/hushcut">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
-
-<h3><img src="crosscheck.png" alt="" width="28" align="absmiddle"> &nbsp;Crosscheck</h3>
-
-<p>Why is an Arabic invoice AED 121.80 higher than the English purchase order? Follow the line items, then add a signed amendment to see how it changes the recommendation.</p>
-
-<p><a href="https://ax7k.github.io/crosscheck/"><strong>Investigate the invoice ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/crosscheck">Source</a> &nbsp; <code>Python</code>&nbsp;<code>Tiny&nbsp;Aya</code></p>
 
 <hr>
 
