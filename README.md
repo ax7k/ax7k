@@ -12,24 +12,24 @@
 
 <hr>
 
-<h2>Games &amp; game jams</h2>
+<h2>Games · Abu Dhabi Gaming’s SHIFT Game Jam</h2>
 
-<p>I've placed <strong>1st</strong> and <strong>3rd</strong> at game jams. Here are two games you can try and the story behind our first-place entry.</p>
+<p>In December 2025, my team won <strong>1st place</strong> at Abu Dhabi Gaming’s SHIFT Game Jam with <em>Echoes of the Loom</em>, a game about passing down the Emirati tradition of Al Sadu weaving. I came back in October 2026 with Tanvir Ahmed Anas and Mahad Abdullah, and we took <strong>3rd place</strong> with <em>The Intergalactic Festival</em>.</p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://taanviir.itch.io/the-intergalactic-festival"><img src="https://img.itch.zone/aW1nLzMxMDI3MjU1LmpwZw==/original/gdpxuc.jpg" alt="The Intergalactic Festival" width="100%"></a>
 <h3>The Intergalactic Festival · 3rd place</h3>
-<p>Win a pavilion for Earth. Each alien host changes the rules of your card battle, and each passport stamp gives your deck a permanent power.</p>
-<p>Built with Tanvir Ahmed Anas and Mahad Abdullah in one weekend for <a href="https://itch.io/jam/shift-game-jam/rate/5180443">SHIFT Game Jam · Oct 2026</a>.</p>
+<p>Earth finally gets invited to the festival, and you’re the one we send. To get Earth its own pavilion, you have to beat every alien host at cards. Just when you’ve figured out the rules, the next host changes them.</p>
+<p>We built this in one weekend at Abu Dhabi University for <a href="https://itch.io/jam/shift-game-jam/rate/5180443">SHIFT Game Jam · Oct 2026</a>.</p>
 <p><a href="https://taanviir.itch.io/the-intergalactic-festival"><strong>Play in browser ↗</strong></a> &nbsp; <code>Unity 6</code></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://aikram.itch.io/kage"><img src="https://img.itch.zone/aW1nLzMyMjk5MjQxLnBuZw==/original/HcLinU.png" alt="KAGE" width="100%"></a>
 <h3>KAGE</h3>
-<p>Rent out your shadow and guide a client through a city before time runs out. Step under a streetlamp and your shadow can flip your controls.</p>
-<p>My 3D escort game for <a href="https://itch.io/jam/shift-game-jam-november-2026/rate/5368628">SHIFT Game Jam · Nov 2026</a>.</p>
+<p>Someone doesn’t have a shadow, so they rent yours for the walk across town. You’ve got to get them there before the rental runs out. Then you walk under a streetlamp, your shadow swings in front of you, and suddenly left is right.</p>
+<p>I made KAGE for the <a href="https://itch.io/jam/shift-game-jam-november-2026/rate/5368628">November 2026 SHIFT Game Jam</a>.</p>
 <p><a href="https://aikram.itch.io/kage"><strong>Download for Windows ↗</strong></a> &nbsp; <code>Unity</code></p>
 </td>
 </tr>
