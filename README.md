@@ -19,16 +19,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://taanviir.itch.io/the-intergalactic-festival"><img src="https://img.itch.zone/aW1nLzMxMDI3MjU1LmpwZw==/original/gdpxuc.jpg" alt="The Intergalactic Festival" width="100%"></a>
+<a href="https://taanviir.itch.io/the-intergalactic-festival"><img src="festival-wide.png" alt="The Intergalactic Festival" width="100%"></a>
 <h3>The Intergalactic Festival · 3rd place</h3>
 <p>Earth finally gets invited to the festival, and you’re the one we send. To get Earth its own pavilion, you have to beat every alien host at cards. Just when you’ve figured out the rules, the next host changes them.</p>
 <p>We built this in one weekend at Abu Dhabi University for <a href="https://itch.io/jam/shift-game-jam/rate/5180443">SHIFT Game Jam · Oct 2026</a>.</p>
 <p><a href="https://taanviir.itch.io/the-intergalactic-festival"><strong>Play in browser ↗</strong></a> &nbsp; <code>Unity 6</code></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://aikram.itch.io/kage"><img src="https://img.itch.zone/aW1nLzMyMjk5MjQxLnBuZw==/original/HcLinU.png" alt="KAGE" width="100%"></a>
+<a href="https://aikram.itch.io/kage"><img src="kage-wide.png" alt="KAGE" width="100%"></a>
 <h3>KAGE</h3>
-<p>Say someone needs to get across town, but they don’t have a shadow of their own. In KAGE, they can rent yours. The catch is that you have to go with them, and the clock’s already ticking.</p>
+<p>You play as a shadow for hire. Your job is to guide a client through the city’s crowded streets and drop them off before their rental runs out. If you’re late, they’re left out there without a shadow.</p>
 <p>I made KAGE for the <a href="https://itch.io/jam/shift-game-jam-november-2026/rate/5368628">November 2026 SHIFT Game Jam</a>.</p>
 <p><a href="https://aikram.itch.io/kage"><strong>Download for Windows ↗</strong></a> &nbsp; <code>Unity</code></p>
 </td>
