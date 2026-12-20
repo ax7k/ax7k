@@ -28,7 +28,7 @@
 <td width="50%" valign="top">
 <a href="https://aikram.itch.io/kage"><img src="https://img.itch.zone/aW1nLzMyMjk5MjQxLnBuZw==/original/HcLinU.png" alt="KAGE" width="100%"></a>
 <h3>KAGE</h3>
-<p>Someone doesn’t have a shadow, so they rent yours for the walk across town. You’ve got to get them there before the rental runs out. Then you walk under a streetlamp, your shadow swings in front of you, and suddenly left is right.</p>
+<p>Say someone needs to get across town, but they don’t have a shadow of their own. In KAGE, they can rent yours. The catch is that you have to go with them, and the clock’s already ticking.</p>
 <p>I made KAGE for the <a href="https://itch.io/jam/shift-game-jam-november-2026/rate/5368628">November 2026 SHIFT Game Jam</a>.</p>
 <p><a href="https://aikram.itch.io/kage"><strong>Download for Windows ↗</strong></a> &nbsp; <code>Unity</code></p>
 </td>
