@@ -2,11 +2,13 @@
 
 <p>I build AI tools that let you check the model’s work yourself. Try these two in your browser.</p>
 
-<h3><img src="hushcut.png" alt="" width="28" align="absmiddle"> &nbsp;Hushcut</h3>
+<h3><img src="https://raw.githubusercontent.com/ax7k/hushcut/main/docs/mark.svg" alt="" width="28" align="absmiddle"> &nbsp;hushere.</h3>
 
-<p>Select a name in a voicemail transcript and hear “Person A” in its place. Compare the two recordings before exporting a WAV. Your audio stays in the browser.</p>
+<p>Made with <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"><strong>Cohere Transcribe 2 Nano</strong></a> · 450M parameters</p>
 
-<p><a href="https://ax7k.github.io/hushcut/"><strong>Edit a sample voicemail ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/hushcut">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
+<p>Turn a support call into a training clip. Remove the caller’s name and phone number, then listen to the refund conversation. Record your own voice for live transcription, restore individual details, and export a WAV or copy the redacted text. Audio stays in your browser.</p>
+
+<p><a href="https://ax7k.github.io/hushcut/"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/hushcut">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
 
 <h3><img src="crosscheck.png" alt="" width="28" align="absmiddle"> &nbsp;Crosscheck</h3>
 
