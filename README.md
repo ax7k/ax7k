@@ -29,7 +29,7 @@
 <a href="https://aikram.itch.io/kage"><img src="kage-wide.png" alt="KAGE" width="100%"></a>
 <h3>KAGE</h3>
 <p>You play as a shadow for hire. Your job is to guide a client through the city’s crowded streets and drop them off before their rental runs out. If you’re late, they’re left out there without a shadow.</p>
-<p>I made KAGE for the <a href="https://itch.io/jam/shift-game-jam-november-2026/rate/5368628">November 2026 SHIFT Game Jam</a>.</p>
+<p>I made KAGE for the <a href="https://aikram.itch.io/kage">November 2026 SHIFT Game Jam</a>.</p>
 <p><a href="https://aikram.itch.io/kage"><strong>Download for Windows ↗</strong></a> &nbsp; <code>Unity</code></p>
 </td>
 </tr>
