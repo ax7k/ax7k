@@ -8,7 +8,7 @@
 
 <p>Turn a support call into a training clip. Remove the caller’s name and phone number, then listen to the refund conversation. Record your own voice for live transcription, restore individual details, and export a WAV or copy the redacted text. Audio stays in your browser.</p>
 
-<p><a href="https://ax7k.github.io/hushere/"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/hushere">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
+<p><a href="https://ax7k.github.io/hushere/" target="_blank" rel="noopener noreferrer"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/hushere">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
 
 <hr>
 
