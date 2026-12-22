@@ -2,13 +2,13 @@
 
 <p>I build AI tools that let you check the model’s work yourself. I also make games in Unity and Godot.</p>
 
-<h3><img src="https://raw.githubusercontent.com/ax7k/hushere/main/docs/mark.svg" alt="" width="28" align="absmiddle"> &nbsp;hushere.</h3>
+<h3><img src="coho.svg" alt="" width="28" align="absmiddle"> &nbsp;coho.</h3>
 
 <p>Made with <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"><strong>Cohere Transcribe 2 Nano</strong></a> · 450M parameters</p>
 
-<p>Turn a support call into a training clip. Remove the caller’s name and phone number, then listen to the refund conversation. Record your own voice for live transcription, restore individual details, and export a WAV or copy the redacted text. Audio stays in your browser.</p>
+<p>Turn a support call into a training clip. Remove the caller’s name and phone number, then listen to the refund conversation. Or dictate a message and say “Coho, make it an email.” You can bring back individual words, copy the transcript, or export the edited audio and subtitles. Audio stays in your browser.</p>
 
-<p><a href="https://ax7k.github.io/hushere/" target="_blank" rel="noopener noreferrer"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/hushere">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
+<p><a href="https://ax7k.github.io/coho/" target="_blank" rel="noopener noreferrer"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/coho">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
 
 <hr>
 
