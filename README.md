@@ -8,7 +8,7 @@
 
 <p>Turn a support call into a training clip. Remove the caller’s name and phone number, then listen to the refund conversation. Or dictate a message and say “Coho, make it an email.” You can bring back individual words, copy the transcript, or export the edited audio and subtitles. Audio stays in your browser.</p>
 
-<p><a href="https://ax7k.github.io/coho/" target="_blank" rel="noopener noreferrer"><strong>Try the training call ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/coho">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
+<p><a href="https://ax7k.github.io/coho/" target="_blank" rel="noopener noreferrer"><strong>Try the training call</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ax7k/coho">Source</a> &nbsp; <code>JavaScript</code>&nbsp;<code>WebGPU</code></p>
 
 <hr>
 
@@ -23,14 +23,14 @@
 <h3>The Intergalactic Festival · 3rd place</h3>
 <p>Earth finally gets invited to the festival, and you’re the one we send. To get Earth its own pavilion, you have to beat every alien host at cards. Just when you’ve figured out the rules, the next host changes them.</p>
 <p>We built this in one weekend at Abu Dhabi University for <a href="https://itch.io/jam/shift-game-jam/rate/5180443">SHIFT Game Jam · Oct 2026</a>.</p>
-<p><a href="https://taanviir.itch.io/the-intergalactic-festival"><strong>Play in browser ↗</strong></a> &nbsp; <code>Unity 6</code></p>
+<p><a href="https://taanviir.itch.io/the-intergalactic-festival"><strong>Play in browser</strong></a> &nbsp; <code>Unity 6</code></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://aikram.itch.io/kage"><img src="kage-wide.png" alt="KAGE" width="100%"></a>
 <h3>KAGE</h3>
 <p>You play as a shadow for hire. Your job is to guide a client through the city’s crowded streets and drop them off before their rental runs out. If you’re late, they’re left out there without a shadow.</p>
 <p>I made KAGE for the <a href="https://aikram.itch.io/kage">November 2026 SHIFT Game Jam</a>.</p>
-<p><a href="https://aikram.itch.io/kage"><strong>Download for Windows ↗</strong></a> &nbsp; <code>Unity</code></p>
+<p><a href="https://aikram.itch.io/kage"><strong>Download for Windows</strong></a> &nbsp; <code>Unity</code></p>
 </td>
 </tr>
 </table>
